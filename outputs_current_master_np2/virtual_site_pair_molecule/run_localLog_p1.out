@@ -1,0 +1,12 @@
+
+ *** Local logger file of MPI task 1 in communicator 0 ***
+ *** PID      = 4024091
+ *** Hostname = login3
+
+ ===== Routine Calling Stack ===== 
+
+            5 force_nonbond
+            4 fist_calc_energy_force
+            3 velocity_verlet
+            2 qs_mol_dyn_low
+            1 CP2K

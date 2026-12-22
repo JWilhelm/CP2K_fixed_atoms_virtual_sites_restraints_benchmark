@@ -1,0 +1,859 @@
+
+
+                      ************* ******** ***********   
+                     ************* **********************  
+                     ****     **** ****      ***********   
+                     ******** ****  *******     ****       
+                     *******  ****   *******   ****        
+                     ****     ****       ****  ****        
+                     ****     **** **********  ****        
+                      ****     **** ********    ****       
+                     FRONTIERS IN SIMULATION TECHNOLOGY    
+                                                           
+                        C.J. Mundy, S. Balasubramanian,    
+                     Ken Bagchi, J. Hutter, Ari Seitsonen  
+                      IFW Kuo, T. Laino, J. VandeVondele   
+                                 Version 1.0               
+
+                                                           
+
+
+ EWALD| Summation is done by:                                               SPME
+ EWALD| Alpha parameter [       ANGSTROM^-1]                              0.5000
+ EWALD| Real Space Cutoff [          ANGSTROM]                            6.7478
+ EWALD| G-space max. Miller index                         25        25        25
+ EWALD| Spline interpolation order                                             6
+
+ GENERATE|  Preliminary Number of Bonds generated:                             4
+ GENERATE|  Achieved consistency in connectivity generation.
+ GENERATE|  Number of Bonds generated:                                         4
+ GENERATE|  Preliminary Number of Bends generated:                             2
+ GENERATE|  Number of Bends generated:                                         2
+ GENERATE|  Number of UB generated:                                            2
+ GENERATE|  Preliminary Number of Torsions generated:                          0
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ FORCEFIELD| Total charge of the classical system:                  0.0000000000
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ SPLINE_INFO| Generating 3 splines for NONBONDED14 interactions 
+              Due to 2 different atomic kinds
+  ...1  ...2  ...3
+ SPLINE_INFO| Number of unique splines computed:            1
+
+ SPLINE_INFO| Generating 3 splines for NONBONDED interactions 
+              Due to 2 different atomic kinds
+  ...1  ...2  ...3
+ SPLINE_INFO| Number of unique splines computed:            2
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002746218905936
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001203416695951
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000422429121848
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002025280737436
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003510658100047
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004802923109510
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005850262300339
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006627098200777
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007133914880904
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007394704230717
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007452418610364
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007362949188121
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007188234257414
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006989138692816
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006818736546906
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006716577402046
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006704427375134
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006783854203111
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006935880459324
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007122766304158
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007291811498151
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007380894289786
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007325302179960
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007065266197626
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006553499027691
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005761972602802
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004687168893343
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003353116659751
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001811694196362
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000139940419254
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001565545984156
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003196663897276
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004643512634504
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005804663017597
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.006596800341149
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.006962602852500
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.006875950617261
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.006343917161620
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005405413096958
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004126757409348
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002594791511247
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000908386846066
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000830687557475
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002526575532284
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004096969021351
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005478903817068
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006632290838208
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007541016349617
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008211688131712
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008670316552308
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008957384091113
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009121865222701
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009214811017344
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009283112126934
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009364007604574
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009480821134882
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009640289957548
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009831713250129
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.010027994421207
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.010188493587174
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.010263450903456
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.010199597198087
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009946445384425
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009462665271593
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008721898359537
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007717380913294
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006464823146962
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005003143112041
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003392869509520
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001712285193724
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000051647130865
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001493953212931
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002832373637454
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003882075706992
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004578912705626
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004881425201233
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004774173454818
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004268816044106
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003402840309817
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002236059064516
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000845202963935
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000682861193317
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002258600133395
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003797208445227
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005225183400499
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006485449136945
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007540588291255
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008373968228264
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008988784497943
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009405255899220
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009656371047470
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009782695468277
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009826801340729
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009827880514274
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009817053537668
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009813801534286
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009823832886757
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009838561752159
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009836229239860
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009784549630113
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009644622829832
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.009375730676842
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008940539550027
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008310178971546
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007468661378364
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006416163350417
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005170800017936
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003768682429580
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002262231738236
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000716906316160
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000793349442614
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002191521349791
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003403342582275
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004363034030256
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005018506561635
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005335590075104
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.005300895097577
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004922986702161
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.004231672826978
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003275388148728
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002116874700577
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000827584706842
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000518588067304
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001851546271871
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003110504428534
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004248202253810
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005233428461147
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006051696117197
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006704139706367
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007204899281312
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007577400125152
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007850018454592
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008051644219405
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008207620371308
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008336463684285
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008447666591937
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008540754315765
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008605637656979
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008624169931111
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008572697119990
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008425293855261
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008157314276147
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007748864443521
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007187826441759
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006472132156722
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005611087503505
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004625667884507
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003547820035374
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002418892052368
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001287359290013
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000206020075967
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000771181652809
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001592564903228
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002212201068184
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002593293954779
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002711199305372
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002555777804840
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002132759468290
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001463846151052
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000585398852266
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000454261496415
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001598711516479
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002788027977944
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003963604793822
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005072624253207
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006071685350543
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006929230267242
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007626589882978
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008157657457627
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008527363096366
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008749244877112
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008842480478413
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008828762289054
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008729372638710
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008562754879949
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008342791513953
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.008077903249615
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007770983326056
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007420089326725
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007019739028063
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006562605182778
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006041381427147
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005450599414665
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004788211301009
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004056803892701
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003264372143885
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002424626981590
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001556850856648
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000685331454460
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000161592320171
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000952838201779
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001656203786388
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002240251654011
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002676376651007
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002940939501238
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003017311770833
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002897638224013
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002584096706845
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002089438489559
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001436638923512
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000657585517878
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000209131883935
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001121114323978
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002035391569369
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002911600969353
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003714717202506
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004417027034986
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004999176711877
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005450272018145
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005767146601829
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005953015275979
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006015781933724
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005966277122644
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005816665334673
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005579198139741
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005265409478910
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004885766631773
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004449716122596
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003966008131880
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003443152890318
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002889861497292
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002315350820148
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001729441111972
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001142435227142
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000564826973108
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000006930499146
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000521455756760
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001011241877677
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001454017577630
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001841774863295
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002166422823156
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002419209087309
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002590228494788
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002668236675167
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002640972131133
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002496110883280
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002222838109282
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001813851448594
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001267459525117
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000589358302148
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000206309861327
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001096883628382
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002052170501906
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003036360024913
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004010563066632
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004935593645410
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005774617265594
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006495369594474
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007071769172672
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007484872929230
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007723226035167
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007782723394699
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007666126431159
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.007382371479971
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006945775837789
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006375206302353
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005693233867767
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004925265520200
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004098625443817
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003241555886747
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002382120611050
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001547018101989
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000760342805037
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000042367242319
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000591548169139
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001131782059846
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001574861945953
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001923305602788
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002184779922988
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002370547844606
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002493304276252
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002564658592752
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002592663701019
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002579870199491
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002522357092637
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002410042887088
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002228336646845
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001960905010674
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001593081945757
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001115300782863
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000525923068081
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000167024469417
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000945458446459
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001782179616608
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002642903197934
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003488992647990
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004280470570759
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004978928929109
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005550064579581
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005965687181759
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006205153402088
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006256255923923
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006115633528566
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005788774095863
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005289666179725
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004640128351251
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003868819838651
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003009919146165
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002101454359868
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001183283698737
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000294758796685
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000527844143457
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001253971718384
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001861288777924
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002337720314853
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002682694083537
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002907248564382
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003032759226059
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003088211377424
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003106193567920
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003118056138594
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003148910045869
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003213265673010
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003312085101917
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003431834660389
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003545808057820
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003617604575898
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003606269428422
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003472311880452
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.003183671473145
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002720733134139
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002079687144631
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001273840486891
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000332836683873
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000699946038967
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001771332594778
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002823044031008
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003796580347929
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004637820278063
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005300992810677
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005751802737305
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005969597896777
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005948541146040
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005697797891642
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005240778428128
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004613492991623
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003862094802624
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003039709112158
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002202679060734
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001406405031484
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000701013889658
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000127164933615
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000287630489382
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000531748024214
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000610816028322
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000547345938526
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000378426581330
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000151528988549
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000081233556452
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000269756173189
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000372654184707
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000363098455192
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000232906768575
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000005760897109
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000321427342032
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000666979271306
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000985552035746
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001217835931893
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001309806285821
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001219818373114
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000924118246376
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000420084574592
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000273117876343
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001116402130822
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002054733114527
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003022580897004
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003950132471291
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004769572546370
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005420857466806
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005856557415513
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.006045492551496
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005975015154279
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005651883491064
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.005101737543091
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.004367231487940
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.003504915370673
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.002581001341438
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001666208509337
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000829961185232
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000134317073551
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000371886702994
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000658085772228
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000715609510058
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000559282393978
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000226575976117
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000225845997751
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000727994306707
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001204269346920
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001582152716036
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001800820364958
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001818598613873
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001618314759792
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.001209852590670
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.000629559766898
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000063472586903
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.000793866873418
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.001478427944715
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002035638370766
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002395044184336
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002505389639389
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]            0.002340515609576

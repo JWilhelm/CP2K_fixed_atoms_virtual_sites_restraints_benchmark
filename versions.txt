@@ -1,0 +1,3 @@
+Current CP2K master: commit f4bf64eda0 (22 December 2026)
+Pull request: the same commit plus the changes of src/force_env_methods.F and src/restraint.F
+Release build, GCC 14.3.0, OpenMPI 5.0.8, 1 OpenMP thread, 1 and 2 MPI ranks

@@ -1,0 +1,57 @@
+RUNNING THE L-BFGS-B CODE
+
+it    = iteration number
+nf    = number of function evaluations
+nseg  = number of segments explored during the Cauchy search
+nact  = number of active bounds at the generalized Cauchy point
+sub   = manner in which the subspace minimization terminated:
+        con = converged, bnd = a bound was reached
+itls  = number of iterations performed in the line search
+stepl = step length used
+tstep = norm of the displacement (total step)
+projg = norm of the projected gradient
+f     = function value
+
+           * * *
+
+Machine precision = 2.220D-16
+ N =           18    M =            5
+
+   it   nf  nseg  nact  sub  itls  stepl    tstep     projg        f
+    0    1     -     -   -     -     -        -     5.974D-02  6.409D-03
+    1    3     1     0  ---    1  1.5D+00  1.8D-01  1.978D-02 -4.568D-03
+    2    4     0     0  con    0  1.0D+00  5.1D-02  8.149D-03 -5.622D-03
+    3    5     0     0  con    0  1.0D+00  3.4D-02  4.271D-03 -5.937D-03
+    4    6     0     0  con    0  1.0D+00  6.4D-02  6.219D-03 -6.344D-03
+    5    7     0     0  con    0  1.0D+00  1.1D-01  4.702D-03 -6.846D-03
+    6    8     0     0  con    0  1.0D+00  1.3D-01  5.906D-03 -7.213D-03
+    7    9     0     0  con    0  1.0D+00  9.7D-02  8.161D-03 -7.309D-03
+    8   10     0     0  con    0  1.0D+00  2.3D-02  3.432D-03 -7.437D-03
+    9   11     0     0  con    0  1.0D+00  3.5D-02  1.696D-03 -7.484D-03
+   10   12     0     0  con    0  1.0D+00  2.9D-02  1.139D-03 -7.519D-03
+   11   14     0     0  con    1  3.2D-01  1.7D-02  2.797D-03 -7.536D-03
+   12   15     0     0  con    0  1.0D+00  2.7D-02  1.054D-03 -7.554D-03
+   13   16     0     0  con    0  1.0D+00  3.3D-03  4.557D-04 -7.557D-03
+   14   17     0     0  con    0  1.0D+00  7.5D-03  6.247D-04 -7.561D-03
+   15   18     0     0  con    0  1.0D+00  1.5D-02  8.497D-04 -7.568D-03
+   16   19     0     0  con    0  1.0D+00  3.6D-02  1.211D-03 -7.580D-03
+   17   20     0     0  con    0  1.0D+00  7.0D-02  1.060D-03 -7.601D-03
+   18   21     0     0  con    0  1.0D+00  6.2D-02  2.741D-03 -7.612D-03
+   19   22     0     0  con    0  1.0D+00  1.5D-02  8.818D-04 -7.633D-03
+   20   23     0     0  con    0  1.0D+00  2.6D-02  7.705D-04 -7.645D-03
+   21   24     0     0  con    0  1.0D+00  2.4D-02  1.400D-03 -7.659D-03
+   22   26     0     0  con    1  4.9D-01  5.8D-02  2.397D-03 -7.675D-03
+   23   27     0     0  con    0  1.0D+00  4.6D-02  1.103D-03 -7.697D-03
+   24   28     0     0  con    0  1.0D+00  2.3D-02  1.052D-03 -7.708D-03
+   25   29     0     0  con    0  1.0D+00  4.2D-02  1.104D-03 -7.720D-03
+   26   30     0     0  con    0  1.0D+00  3.6D-02  1.235D-03 -7.724D-03
+   27   31     0     0  con    0  1.0D+00  5.7D-03  6.378D-04 -7.729D-03
+   28   32     0     0  con    0  1.0D+00  5.5D-03  5.608D-04 -7.731D-03
+   29   33     0     0  con    0  1.0D+00  1.3D-02  3.967D-04 -7.734D-03
+   30   34     0     0  con    0  1.0D+00  3.4D-02  1.731D-03 -7.735D-03
+   31   35     0     0  con    0  1.0D+00  5.5D-03  7.294D-04 -7.740D-03
+   32   36     0     0  con    0  1.0D+00  1.8D-02  9.353D-04 -7.745D-03
+   33   37     0     0  con    0  1.0D+00  4.5D-02  8.928D-04 -7.751D-03
+   34   38     0     0  con    0  1.0D+00  5.4D-02  2.101D-03 -7.754D-03
+   35   39     0     0  con    0  1.0D+00  1.3D-02  4.756D-04 -7.758D-03
+   36   40     0     0  con    0  1.0D+00  3.3D-03  4.448D-04 -7.759D-03
